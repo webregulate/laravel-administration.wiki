@@ -1,1 +1,1 @@
-See: https://zephni.github.io/wr-laravel-administration
+See: https://webregulate.github.io/laravel-administration
